@@ -7,6 +7,8 @@ Projeto desenvolvido durante a imersão **NLW Agents**, da **Rocketseat**.
 As anotações de aula da imersão estão em
 [`docs/anotacoes-da-imersao.md`](docs/anotacoes-da-imersao.md).
 
+![Assistente de Meta](docs/screenshot.png)
+
 ## Como funciona
 
 1. Você informa a sua própria chave da API do Gemini (ela não fica salva

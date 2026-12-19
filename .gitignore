@@ -1,0 +1,16 @@
+# Segredos locais (a chave do Gemini é digitada na página, nunca versionada)
+.env
+.env.*
+
+# Sistema operacional / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
+
+
+
+
+
